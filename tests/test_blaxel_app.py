@@ -52,7 +52,7 @@ def test_model_answer_posts_to_gateway():
 
     def fake_post_json(url, payload, headers, timeout):
         assert url == "https://run.blaxel.ai/coffee-code-philly/models/sandbox-openai/v1/chat/completions"
-        assert payload["model"] == "gpt-4o-mini"
+        assert payload["model"] == "gpt-6-luna"
         assert payload["messages"][1] == {"role": "user", "content": "when?"}
         assert headers == FakeSettings.headers
         assert timeout == 90
