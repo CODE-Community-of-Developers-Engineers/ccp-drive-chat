@@ -35,7 +35,7 @@ async def _model_answer(question: str, docs: list[dict]) -> str:
     from blaxel.core.common import settings
 
     model_name = os.environ.get("BLAXEL_MODEL", "sandbox-openai")
-    provider_model = os.environ.get("BLAXEL_PROVIDER_MODEL", "gpt-4o-mini")
+    provider_model = os.environ.get("BLAXEL_PROVIDER_MODEL", "gpt-6-luna")
     url = _model_url(model_name)
 
     system = (
